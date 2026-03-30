@@ -1,0 +1,6 @@
+build/
+bck/
+*.o
+*.tar.gz
+geom_player
+geom_player_clean/build/
